@@ -1,0 +1,1068 @@
+Content-Type: multipart/related; boundary="----=_roster_related"
+MIME-Version: 1.0
+Authentication-Results: mx.google.com; dkim=pass
+ header.i=@example.onmicrosoft.com header.s=selector2 header.b=AbCdEfGh;
+ spf=pass (google.com: domain of roster@example.com designates 192.0.2.10 as
+ permitted sender) smtp.mailfrom=roster@example.com; dmarc=pass (p=NONE
+ sp=NONE dis=NONE) header.from=example.com
+From: Roster Manager <roster@example.com>
+To: Roster Manager <roster@example.com>
+Subject: Roster 7th Dec 2026 - 13th Dec 2026 Auckland
+Date: Fri, 04 Dec 2026 05:05:23 +0000
+Message-ID: <synthetic-roster-2026-12-07@example.com>
+
+------=_roster_related
+Content-Type: multipart/alternative; boundary="----=_roster_alternative"
+MIME-Version: 1.0
+
+------=_roster_alternative
+Content-Type: text/plain; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+Hi all,
+
+Please see the roster for next week below.
+
+DATE
+07/12/2026
+08/12/2026
+09/12/2026
+10/12/2026
+11/12/2026
+12/12/2026
+13/12/2026
+Staff Name
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday (XMAS DO!)
+Saturday
+Sunday
+Branch Manager
+Morgan
+Office(Timesheet QC)
+WR/Insurance
+Office
+Office
+Office
+OFF
+OFF
+Shift Supervisor
+Riley
+OFF
+09:00am-6:00pm
+09:00am-6:00pm
+09:00am-6:00pm
+OFF
+OFF
+OFF
+Dineth
+8:00am &#8211; 5:30pm
+
+OFF
+08:30am-5:00pm
+9:30am(CBD start) &#8211; 6:30pm
+9:30am - 5:30pm (PM12345)
+7:00am&nbsp;&ndash;&nbsp;4:00pm(fleet training/CSR)
+Avery
+9:30am - 7:00pm
+OFF
+9:30am - 7:00pm(agent review/CSR)
+OFF
+8:30am - 5:30pm
+OFF
+OFF
+Quinn
+Parking PM18470 9pm
+Rowan
+8:30am &#8211; 5:30pm
+Grooming Supervisor
+Harper
+OFF
+7:30am - 5:00pm
+7:30am - 5:00pm
+7:30am - 5:00pm
+7:30am - 5:00pm
+7:30am - 5:00pm
+OFF
+Shuttle Driver/Site maintenance Assistant
+Emerson
+08:30am-5:30pm
+08:30am-5:30pm
+OFF
+OFF
+OFF
+OFF
+OFF
+Office Cleaning
+Avery
+Harper
+Riley
+Morgan
+Dineth
+Harper
+Avery
+
+------=_roster_alternative
+Content-Type: text/html; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns:o=3D"urn:schemas-microsoft-com:office:office"><head><meta http-=
+equiv=3D"Content-Type" content=3D"text/html; charset=3Dus-ascii"></head><bo=
+dy lang=3D"EN-NZ"><div class=3D"WordSection1"><p class=3D"MsoNormal">Hi all=
+,<o:p></o:p></p><p class=3D"MsoNormal">Please see the roster for next week =
+below.<o:p></o:p></p><table class=3D"MsoNormalTable" border=3D"0" cellspaci=
+ng=3D"0" cellpadding=3D"0" width=3D"1275" style=3D"width:956.55pt;border-co=
+llapse:collapse">
+<tbody>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">DATE</span></b><span style=3D"font-family:&quot;Calib=
+ri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">07/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">08/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">09/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">10/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">11/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">12/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">13/12/2026</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Staff Name</span></b><span style=3D"font-family:&quot=
+;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Monday</span></b><span style=3D"font-family:&quot;Cal=
+ibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Tuesday</span></b><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Wednesday</span></b><span style=3D"font-family:&quot;=
+Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Thursday</span></b><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Friday (XMAS DO!)</span></b><span style=3D"font-famil=
+y:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Saturday</span></b><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Sunday</span></b><span style=3D"font-family:&quot;Cal=
+ibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Branch Manager</span></b><span style=3D"font-family:&=
+quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Morgan</span></b><span style=3D"font-family:&quot;Cal=
+ibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Office(Timesheet QC)</span><span style=3D"font-family:&q=
+uot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">WR/Insurance</span><span style=3D"font-family:&quot;Cali=
+bri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Office</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Office</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Office</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Shift Supervisor</span></b><span style=3D"font-family=
+:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Riley</span></b><span style=3D"font-family:&quot;Cali=
+bri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">09:00am-6:00pm</span><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">09:00am-6:00pm</span><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">09:00am-6:00pm</span><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b></b><span style=3D"font-family:&quot;Calibri&quot=
+;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Dineth</span></b><span style=3D"font-family:&quot;Cal=
+ibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">8:00am &#8211; 5:30pm
+</span><span style=3D"font-family:&quot;Calibri&quot;,sans-serif"><o:p></o:=
+p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">08:30am-5:00pm</span><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">9:30am(CBD start) &#8211; 6:30pm</span><span style=3D"fo=
+nt-family:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">9:30am - 5:30pm (PM12345)</span><span style=3D"font-fami=
+ly:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">7:00am&nbsp;&ndash;&nbsp;4:00pm(fleet training/CSR)</spa=
+n><span style=3D"font-family:&quot;Calibri&quot;,sans-serif"><o:p></o:p></s=
+pan></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Avery</span></b><span style=3D"font-family:&quot;Cali=
+bri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">9:30am - 7:00pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">9:30am - 7:00pm(agent review/CSR)</span><span style=3D"f=
+ont-family:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">8:30am - 5:30pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Quinn</span></b><span style=3D"font-family:&quot;Cali=
+bri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Parking PM18470 9pm</span><span style=3D"font-family:&qu=
+ot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Rowan</span></b><span style=3D"font-family:&quot;Cali=
+bri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">8:30am &#8211; 5:30pm</span><span style=3D"font-family:&=
+quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Grooming Supervisor</span></b><span style=3D"font-fam=
+ily:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Harper</span></b><span style=3D"font-family:&quot;Cal=
+ibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">7:30am - 5:00pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">7:30am - 5:00pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">7:30am - 5:00pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">7:30am - 5:00pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">7:30am - 5:00pm</span><span style=3D"font-family:&quot;C=
+alibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b></b><span style=3D"font-family:&quot;Calibri&quot=
+;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Shuttle Driver/Site maintenance Assistant</span></b><=
+span style=3D"font-family:&quot;Calibri&quot;,sans-serif"><o:p></o:p></span=
+></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Emerson</span></b><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">08:30am-5:30pm</span><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">08:30am-5:30pm</span><span style=3D"font-family:&quot;Ca=
+libri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">OFF</span><span style=3D"font-family:&quot;Calibri&quot;=
+,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+<tr>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><b><span style=3D"font-family:&quot;Calibri&quot;,sa=
+ns-serif;color:black">Office Cleaning</span></b><span style=3D"font-family:=
+&quot;Calibri&quot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Avery</span><span style=3D"font-family:&quot;Calibri&quo=
+t;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Harper</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Riley</span><span style=3D"font-family:&quot;Calibri&quo=
+t;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Morgan</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Dineth</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Harper</span><span style=3D"font-family:&quot;Calibri&qu=
+ot;,sans-serif"><o:p></o:p></span></p>
+</td>
+<td width=3D"161" valign=3D"bottom" style=3D"width:120.5pt;border-top:none;=
+border-left:none;border-bottom:solid black 1.0pt;border-right:solid black 1=
+.0pt;padding:1.5pt 2.25pt 1.5pt 2.25pt">
+<p class=3D"MsoNormal"><span style=3D"font-family:&quot;Calibri&quot;,sans-=
+serif;color:black">Avery</span><span style=3D"font-family:&quot;Calibri&quo=
+t;,sans-serif"><o:p></o:p></span></p>
+</td>
+</tr>
+</tbody>
+</table><p class=3D"MsoNormal"><img width=3D"120" height=3D"40" src=3D"cid:=
+image001.png@01DB0000.00000000"></p></div></body></html>
+------=_roster_alternative--
+
+------=_roster_related
+Content-Type: image/png
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-ID: <image001.png@01DB0000.00000000>
+Content-Disposition: inline; filename="image001.png"
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgAAACAAFUok9dAAAA
+AElFTkSuQmCC
+
+------=_roster_related--

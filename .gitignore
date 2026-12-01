@@ -1,0 +1,20 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Real roster emails contain coworkers' names and hours: keep them local
+samples/
+
+# Runtime state shared with Hermes (proposals, approvals, results)
+exchange/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Backups made before editing configs
+*.bak-*

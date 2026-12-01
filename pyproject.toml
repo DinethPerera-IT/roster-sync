@@ -1,0 +1,23 @@
+[project]
+name = "roster-sync"
+version = "0.1.0"
+description = "Weekly roster email -> my shifts -> iCloud Calendar, with a Hermes Agent confirmation step"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+roster-sync-parse = "roster_sync.parser:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["roster_sync"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
