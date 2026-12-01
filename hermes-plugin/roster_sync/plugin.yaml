@@ -1,0 +1,13 @@
+name: roster_sync
+version: 0.2.0
+description: "Narrow tools for roster-sync: show weekly roster proposals, record an explicit YES, and hand over LLM-extracted rosters. Reads/writes only the roster-sync exchange folder; no shell, no network."
+author: Dineth Perera
+kind: standalone
+platforms:
+  - linux
+provides_tools:
+  - roster_status
+  - roster_show
+  - roster_approve
+  - roster_table
+  - roster_propose_llm

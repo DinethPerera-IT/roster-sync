@@ -96,7 +96,8 @@ With credentials in `.env`:
 ## Hermes Agent integration (optional)
 
 See [docs/hermes-integration.md](docs/hermes-integration.md): two mounts, the skill in
-[hermes-skill/roster-sync](hermes-skill/roster-sync/SKILL.md), the email gateway settings, and
+[hermes-skill/roster-sync](hermes-skill/roster-sync/SKILL.md), the
+[roster_sync plugin](hermes-plugin/roster_sync/) (the email channel gets only its five tools, no shell), the email gateway settings, and
 **why the email allowlist matters**: an agent with shell access that reads inbound email is a
 prompt-injection target, so only my own DMARC-authenticated addresses can reach it, and the
 roster itself never goes through the model unless the parser fails.
@@ -107,7 +108,7 @@ roster itself never goes through the model unless the parser fails.
 .venv/bin/pytest -q
 ```
 
-133 tests, no network: the parser (real formats: en dash vs hyphen, `&#8211;`, `08:30am`, notes
+142 tests, no network: the parser (real formats: en dash vs hyphen, `&#8211;`, `08:30am`, notes
 before/after the dash, OFF, blank, 6 or 7 columns, office cleaning, every failure mode), the
 sender check (DMARC, ARC, forged headers), the calendar logic against an in-memory calendar
 (idempotency, revisions, partial failures), and the full email → proposal → approval → calendar
@@ -127,7 +128,8 @@ roster_sync/
   apply.py           approval → calendar → result
   notify.py          proposal / failure emails
   cli.py             `roster-sync` command
-hermes-skill/roster-sync/   SKILL.md + scripts/roster_agent.py (stdlib, runs in the container)
+hermes-skill/roster-sync/   SKILL.md for Hermes (how to handle the YES / READ IT replies)
+hermes-plugin/roster_sync/  Hermes plugin: 5 narrow tools over exchange/ (stdlib, no shell)
 systemd/             fetch timer, apply path unit (user units)
 scripts/             setup-exchange.sh, install-systemd.sh
 docs/                hermes-integration.md

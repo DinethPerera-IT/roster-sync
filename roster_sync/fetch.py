@@ -32,6 +32,8 @@ from .mailauth import check_sender
 from .notify import TAG, Mailer, failure_message, proposal_message
 
 ROSTER_SUBJECT = re.compile(r"\broster\b", re.IGNORECASE)
+REPLY_PREFIX = re.compile(r"^\s*(?:(?:re|fw|fwd)\s*:\s*)+", re.IGNORECASE)  # so a manual forward and an
+                                                                             # auto-forward give identical events
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MAX_GRID_ROWS = 80
 MAX_CELL = 200
@@ -86,7 +88,7 @@ def process(raw: bytes, s: Settings, ex: Path, mailer, planner=None, today: date
         mailer.send(*failure_message(meta))
         return Outcome("needs-llm", str(e))
 
-    roster["subject"] = subject
+    roster["subject"] = REPLY_PREFIX.sub("", subject)
     warnings = roster.pop("warnings", [])
     try:
         roster = events.validate(roster, today=today)
