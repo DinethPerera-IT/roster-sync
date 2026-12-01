@@ -1,0 +1,10 @@
+[Unit]
+Description=roster-sync: watch for approvals from Hermes
+
+[Path]
+# apply always removes the approval (result goes to exchange/results/), so this can't loop.
+PathExistsGlob=%h/ops/roster-sync/exchange/approvals/*.json
+Unit=roster-sync-apply.service
+
+[Install]
+WantedBy=default.target

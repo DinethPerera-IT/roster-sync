@@ -9,6 +9,9 @@ samples/
 # Runtime state shared with Hermes (proposals, approvals, results)
 exchange/
 
+# Host-only state (which mailbox messages were already processed)
+state/
+
 # Python
 .venv/
 __pycache__/

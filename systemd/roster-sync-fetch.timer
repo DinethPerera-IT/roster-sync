@@ -1,0 +1,10 @@
+[Unit]
+Description=roster-sync: check for roster emails every 15 minutes
+
+[Timer]
+OnCalendar=*:0/15
+RandomizedDelaySec=60
+Persistent=true
+
+[Install]
+WantedBy=timers.target

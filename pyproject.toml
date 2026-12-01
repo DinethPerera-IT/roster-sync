@@ -2,15 +2,15 @@
 name = "roster-sync"
 version = "0.1.0"
 description = "Weekly roster email -> my shifts -> iCloud Calendar, with a Hermes Agent confirmation step"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = "MIT"
-dependencies = []
+dependencies = ["caldav>=3.7", "icalendar>=7.3"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 
 [project.scripts]
-roster-sync-parse = "roster_sync.parser:main"
+roster-sync = "roster_sync.cli:main"
 
 [build-system]
 requires = ["setuptools>=69"]
@@ -21,3 +21,4 @@ packages = ["roster_sync"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tests"]

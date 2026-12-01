@@ -1,0 +1,12 @@
+[Unit]
+Description=roster-sync: apply calendar approvals written by Hermes
+Documentation=file://%h/ops/roster-sync/README.md
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/ops/roster-sync
+ExecStart=%h/ops/roster-sync/.venv/bin/roster-sync apply
+TimeoutStartSec=5min
+NoNewPrivileges=yes
+UMask=0022
